@@ -1,0 +1,25 @@
+# Secrets and private settings - never commit
+.env
+.env.*
+*.key
+*.pem
+.gitleaks.toml
+private-rules.toml
+
+# AI model files (large; license may limit sharing)
+*.gguf
+*.safetensors
+*.bin
+
+# Operating system clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor settings
+.vscode/
