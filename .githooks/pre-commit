@@ -1,0 +1,4 @@
+#!/bin/sh
+# Pre-commit secret scan: blocks the commit if staged changes contain secrets.
+# Private rules live outside this repo and are never committed.
+gitleaks git --pre-commit --staged --redact --no-banner -v --config "$HOME/.config/gitleaks/private-rules.toml"
