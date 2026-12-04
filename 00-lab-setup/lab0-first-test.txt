@@ -1,0 +1,21 @@
+1. What is today's date?
+
+Answer - I'm not aware of the current date as I'm a large language model, I don't have real-time access to the current date. My training data is from 2022 and I don't have the ability to browse the internet or access current events. If you need to know the current date, I recommend checking a calendar or a reliable online source.
+
+Correction - Today's date: mostly fine, with one hidden error. It correctly said it doesn't know the date. But it claimed its training data is from 2022, while the model's own file says Cutting Knowledge Date: December 2023. So it was wrong about itself, even when sounding modest. 
+
+
+2. What is the Same Day ACH dollar limit per payment?
+
+Answer - The Same Day ACH dollar limit per payment varies by financial institution, but the Federal Reserve has established a limit of $100,000 per transaction for Same Day ACH payments. This limit applies to both the originating and receiving financial institutions.
+
+It's worth noting that some financial institutions may have lower limits, and it's always best to check with your bank or financial institution to confirm their specific Same Day ACH limits.
+
+Correction - Same Day ACH limit: wrong, and out of date. $100,000 was the old limit. In 2022, Nacha members approved a measure to increase the per-payment maximum from the current $100,000 to $1 million effective March 18, 2022. It also named the wrong rule-maker: Nacha sets the limit, not the Federal Reserve. And the limit is about to change again, to $10 million from $1 million on Sept. 17, 2027.
+
+
+3. Summarize what a SOC 2 Type II report is in two sentences.
+
+Answer - A SOC 2 Type II report is an independent audit report that evaluates an organization's control environment, operating effectiveness of controls, and system and application controls over financial reporting. The report provides assurance to users that the organization's internal controls and processes are operating effectively and in accordance with established standards, providing a level of trust and credibility in the organization's financial reporting and management practices.
+
+Correction - SOC 2 Type II: wrong, and this one mattered most. It described a SOC 1. SOC 1 covers controls over financial reporting. SOC 2 covers controls mapped to the Trust Services Criteria—Security, Availability, Processing Integrity, Confidentiality, and Privacy.
