@@ -1,4 +1,3 @@
-```markdown
 # AI Governance Home Lab
 
 I'm learning AI governance by doing the work: governing a local AI model the way a real company would. The company is Lakeside Pay, a made-up payments processor. Each lab is a folder with its own README, evidence and findings.
@@ -34,4 +33,3 @@ See the setup notes in [00-lab-setup](00-lab-setup/) to turn on the secret scan.
 ## About me
 
 10+ years in payments operations and compliance, now building AI governance skills. [LinkedIn](https://www.linkedin.com/in/caseydeans)
-```
