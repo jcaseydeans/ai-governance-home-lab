@@ -1,0 +1,7 @@
+               Local time: Mon 2026-12-28 16:42:24 CST
+           Universal time: Mon 2026-12-28 22:42:24 UTC
+                 RTC time: Mon 2026-12-28 22:42:24
+                Time zone: America/Chicago (CST, -0600)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no

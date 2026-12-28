@@ -1,0 +1,15 @@
+Mounted '/dev/dm-1' at '/run/timeshift/307802/backup'
+Device : /dev/dm-1
+UUID   : dd00df86-34fe-4ad5-a0c0-c9961313131d
+Path   : /run/timeshift/307802/backup
+Mode   : RSYNC
+Status : OK
+4 snapshots, 896.6 GB free
+
+Num     Name                 Tags   Description  
+------------------------------------------------------------------------------
+0    >  2026-12-19_15-21-36  O B W               
+1    >  2026-12-26_16-00-01  W                   
+2    >  2026-12-27_16-00-01  D                   
+3    >  2026-12-28_16-00-02  D                   
+

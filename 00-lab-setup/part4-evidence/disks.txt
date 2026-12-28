@@ -1,0 +1,13 @@
+NAME                  SIZE FSTYPE      TRAN   MODEL                     MOUNTPOINTS
+sda                 931.5G             sata   APPLE HDD HTS541010A9E662 
+├─sda1                512M vfat                                         /boot/efi
+├─sda2                1.7G ext4                                         /boot
+└─sda3              929.3G crypto_LUKS                                  
+  └─sda3_crypt      929.3G LVM2_member                                  
+    ├─vgmint-root   927.4G ext4                                         /
+    └─vgmint-swap_1   1.9G swap                                         [SWAP]
+sdb                   113G             sata   APPLE SSD SM0128F         
+├─sdb1                200M vfat                                         
+└─sdb2              112.8G apfs                                         
+sdc                  58.6G             usb    ProductCode               
+└─sdc1               58.6G exfat                                        /media/casey/6745-2301

@@ -1,1 +1,4 @@
 .githooks/* text eol=lf
+
+# Evidence files: keep byte-for-byte so SHA256SUMS always matches
+**/*-evidence/** -text

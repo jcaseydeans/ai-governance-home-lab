@@ -1,0 +1,9 @@
+● ollama.service - Ollama Service
+     Loaded: loaded (/etc/systemd/system/ollama.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-15 23:59:45 CST; 1 week 5 days ago
+   Main PID: 4411 (ollama)
+      Tasks: 19 (limit: 7767)
+     Memory: 22.0M (peak: 3.6G swap: 11.1M swap peak: 11.2M)
+        CPU: 3min 19.377s
+     CGroup: /system.slice/ollama.service
+             └─4411 /usr/bin/ollama serve
