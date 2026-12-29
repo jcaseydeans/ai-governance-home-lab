@@ -2,6 +2,8 @@
 
 This document defines the system boundary and technical controls for Lab 0 of my AI Governance Home Lab—a local AI sandbox built for fictional payments company Lakeside Pay using Ollama, PowerShell 7.7, and GitHub. Through verified configurations, commit history, and security tests, it proves the environment is auditable, separated from cloud AI services, and protected against accidental secret leaks.
 
+> **Update – Part 4 (December 2026):** The model no longer runs on the laptop. It now runs on a dedicated Mac mini with Linux Mint, full-disk encryption, a firewall, and the isolated guest Wi-Fi. This page describes Parts 1–3 as they were built and is kept as history. For the move, the controls on the Mac mini, and the evidence, see the [Part 4 change record](lab0-part4-change-record.md).
+
 ## Purpose and Scope
 
 This lab establishes a controlled environment to practice governing an AI system for Lakeside Pay. **In scope** are three core boundaries: the local Windows 11 laptop and its command-line tools, the local Llama 3.2 model running via Ollama, and the `ai-governance-home-lab` GitHub repository. **Out of scope** are Ollama's cloud models, third-party AI APIs, and any real customer or payment data.
@@ -84,4 +86,4 @@ flowchart LR
 ## Limitations and Next Steps
 
 - **Limitations:** The model runs on a shared personal Windows 11 laptop rather than an isolated sandbox; the pre-commit hook only detects defined rules, can be bypassed locally with `git commit --no-verify`, and is skipped if files are uploaded via GitHub's web interface; three prompts represent a basic smoke test rather than full evaluation.
-- **Next Steps:** Build an AI asset inventory (Lab 1), automate Python accuracy evaluations (Lab 4), and migrate the runtime to an isolated Linux Mac mini sandbox (Lab 7).
+- **Next Steps:** Build an AI asset inventory (Lab 1), automate Python accuracy evaluations (Lab 4), and migrate the runtime to an isolated Linux Mac mini sandbox (Lab 7). *Update: the migration was done early, in Lab 0 Part 4 – see the [change record](lab0-part4-change-record.md).*
